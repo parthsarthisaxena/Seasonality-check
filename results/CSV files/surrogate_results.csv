@@ -1,0 +1,5 @@
+asset,trades,real_R,surrogate_mean,surrogate_5pct,surrogate_95pct,pctile_of_real,p_one_sided
+XAUUSD,81,23.4,9.8,-9.4,31.3,84,0.169
+NIFTY50,23,12.0,2.6,-10.4,19.4,82,0.179
+WTI,50,9.5,-1.2,-18.1,16.3,87,0.134
+PORTFOLIO,154,45.0,11.2,-22.1,43.9,95,0.055
